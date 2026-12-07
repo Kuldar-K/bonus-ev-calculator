@@ -1,5 +1,7 @@
 # bonus-ev-calculator
 
+[![PyPI](https://img.shields.io/pypi/v/bonus-ev-calculator.svg)](https://pypi.org/project/bonus-ev-calculator/)
+
 Expected value, house-edge loss and ruin odds for casino deposit bonuses. One
 file, standard library only, Python 3.8+.
 
@@ -42,20 +44,21 @@ Monte Carlo (10,000 trials, seed 42)
 ## Install
 
 ```bash
+pip install bonus-ev-calculator
+bonus-ev --deposit 100 --wager 40 --rtp 96
+```
+
+That is the whole install: no dependencies, no network access at runtime, no
+telemetry, no config files. Requires Python 3.8 or newer.
+
+Prefer to read the source first? The same script runs straight from a clone,
+with nothing installed:
+
+```bash
 git clone https://github.com/Kuldar-K/bonus-ev-calculator.git
 cd bonus-ev-calculator
 python3 bonus_ev.py --help
 ```
-
-Nothing to install: the script has no dependencies. To get a `bonus-ev` command
-on your `PATH` instead:
-
-```bash
-pip install .
-bonus-ev --deposit 100 --wager 40 --rtp 96
-```
-
-Requires Python 3.8 or newer. No network access, no telemetry, no config files.
 
 ## Formulas
 
