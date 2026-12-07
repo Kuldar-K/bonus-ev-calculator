@@ -34,7 +34,7 @@ import random
 import sys
 from typing import Dict, List, Optional, Tuple
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 STRUCTURES = ("cashable", "sticky", "parachute")
 

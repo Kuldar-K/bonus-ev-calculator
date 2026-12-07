@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bonus-ev-calculator"
-version = "1.0.0"
+version = "1.0.1"
 description = "Expected value, house-edge loss and ruin odds for casino deposit bonuses: closed form plus seeded Monte Carlo."
 readme = "README.md"
 requires-python = ">=3.8"
@@ -42,6 +42,7 @@ bonus-ev = "bonus_ev:main"
 [project.urls]
 Homepage = "https://cryptogambling.best/tools/bonus-ev-calculator/"
 Repository = "https://github.com/Kuldar-K/bonus-ev-calculator"
+Documentation = "https://github.com/Kuldar-K/bonus-ev-calculator#readme"
 Issues = "https://github.com/Kuldar-K/bonus-ev-calculator/issues"
 
 [tool.setuptools]

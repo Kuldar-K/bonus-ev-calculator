@@ -14,7 +14,7 @@ python3 bonus_ev.py --deposit 100 --match 100 --wager 40 --rtp 96
 ```
 
 ```
-bonus-ev-calculator 1.0.0
+bonus-ev-calculator 1.0.1
 structure: CASHABLE
 
 Inputs
@@ -164,7 +164,7 @@ python3 bonus_ev.py --deposit 500 --match 150 --wager 35 --rtp 96 --bonus-cap 10
 ```
 
 ```
-bonus-ev-calculator 1.0.0
+bonus-ev-calculator 1.0.1
 structure: STICKY
 
 Inputs
@@ -197,7 +197,7 @@ python3 bonus_ev.py --deposit 100 --match 200 --wager 30 --rtp 97 --bonus-type p
 ```
 
 ```
-bonus-ev-calculator 1.0.0
+bonus-ev-calculator 1.0.1
 structure: PARACHUTE
 
 Inputs
@@ -232,7 +232,7 @@ python3 bonus_ev.py --deposit 100 --match 100 --wager 20 --rtp 99 --max-cashout 
 ```
 
 ```
-bonus-ev-calculator 1.0.0
+bonus-ev-calculator 1.0.1
 structure: CASHABLE
 
 Inputs
