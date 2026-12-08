@@ -332,6 +332,8 @@ https://cryptogambling.best/tools/bonus-ev-calculator/ — same algebra, same
 defaults, no install. The CLI adds the three structures, the cashout cap and the
 simulation, none of which a page of arithmetic can express.
 
+Live browser demo (runs the PyPI package locally via Pyodide): https://huggingface.co/spaces/Kuldar-K/bonus-ev-calculator
+
 ## License
 
 MIT. See `LICENSE`.
