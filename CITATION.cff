@@ -7,8 +7,7 @@ version: "v1.0.2"
 license: MIT
 repository-code: "https://github.com/Kuldar-K/bonus-ev-calculator"
 authors:
-  - family-names: "K"
-    given-names: "Kuldar"
+  - name: "Kuldar K."
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25626762"
