@@ -1,5 +1,7 @@
 # bonus-ev-calculator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626761.svg)](https://doi.org/10.5281/zenodo.25626761)
+
 [![PyPI](https://img.shields.io/pypi/v/bonus-ev-calculator.svg)](https://pypi.org/project/bonus-ev-calculator/)
 
 Expected value, house-edge loss and ruin odds for casino deposit bonuses. One
@@ -337,3 +339,8 @@ Live browser demo (runs the PyPI package locally via Pyodide): https://huggingfa
 ## License
 
 MIT. See `LICENSE`.
+
+## Citation
+
+Archived on Zenodo: concept DOI (all versions) https://doi.org/10.5281/zenodo.25626761 — this release v1.0.2: https://doi.org/10.5281/zenodo.25626762
+Archived source snapshot on Software Heritage: `swh:1:snp:6dc914987fbeb3a15662307e1d2bd2fb0a329850`

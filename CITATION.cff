@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived version below."
+type: software
+title: "bonus-ev-calculator"
+abstract: "Expected value, house-edge loss and ruin odds for casino deposit bonuses"
+version: "v1.0.2"
+license: MIT
+repository-code: "https://github.com/Kuldar-K/bonus-ev-calculator"
+authors:
+  - family-names: "K"
+    given-names: "Kuldar"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25626762"
+    description: "Zenodo version DOI for v1.0.2"
+  - type: doi
+    value: "10.5281/zenodo.25626761"
+    description: "Zenodo concept DOI (all versions)"
+  - type: swh
+    value: "swh:1:snp:6dc914987fbeb3a15662307e1d2bd2fb0a329850"
+    description: "Software Heritage snapshot"
