@@ -1,5 +1,8 @@
 # bonus-ev-calculator
 
+[![Docs](https://readthedocs.org/projects/bonus-ev-calculator/badge/?version=latest)](https://bonus-ev-calculator.readthedocs.io/en/latest/)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kuldar-K/bonus-ev-calculator/blob/main/notebooks/demo.ipynb)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626761.svg)](https://doi.org/10.5281/zenodo.25626761)
 
 [![PyPI](https://img.shields.io/pypi/v/bonus-ev-calculator.svg)](https://pypi.org/project/bonus-ev-calculator/)
@@ -12,6 +15,8 @@ Every run reports two numbers:
 - a **closed form** that prices the wagering requirement at the house edge, and
 - a **seeded Monte Carlo** that plays the bonus out bet by bet, so ruin and
   cashout caps are priced instead of assumed away.
+
+Documentation: https://bonus-ev-calculator.readthedocs.io/en/latest/ — the executed notebook `notebooks/demo.ipynb` reproduces the EV curves and sweeps below.
 
 ```bash
 python3 bonus_ev.py --deposit 100 --match 100 --wager 40 --rtp 96
