@@ -37,3 +37,7 @@ htmlcov/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Docs build and notebook checkpoints
+site/
+.ipynb_checkpoints/
