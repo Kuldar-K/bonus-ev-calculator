@@ -1,0 +1,26 @@
+# Bonus EV Calculator
+
+> Expected value, house-edge loss and ruin odds for deposit bonuses: a closed form that prices turnover at the house edge plus a seeded Monte Carlo that plays the bonus out bet by bet. Standard-library Python, MIT licensed.
+
+`EV = bonus - turnover * (1 - RTP)` for a cashable bonus, where `turnover = bonus * WR` by default. Sticky and parachute structures apply their own withdrawal rules. The Monte Carlo stakes `bet` per round and returns `bet * payout` with probability `RTP / payout`, reporting completion rate, bust rate and a 95% confidence interval on the mean cashout. Defaults: 10,000 trials, seed 42, payout 2.0x, stake `turnover / 2000`.
+
+## Docs
+
+- [Overview](https://bonus-ev-calculator.readthedocs.io/en/latest/): install, quickstart output, repository layout
+- [Methodology](https://bonus-ev-calculator.readthedocs.io/en/latest/methodology/): inputs, closed-form cashout rules, Monte Carlo round model, why the two layers differ
+- [CLI and API](https://bonus-ev-calculator.readthedocs.io/en/latest/cli-and-api/): every flag, exit codes, verified outputs, JSON schema, library functions
+- [Sweeps and results](https://bonus-ev-calculator.readthedocs.io/en/latest/sweeps/): stake sweep, structure comparison, cashout cap, break-even turnover
+
+## Project
+
+- [Source code](https://github.com/Kuldar-K/bonus-ev-calculator)
+- [PyPI package](https://pypi.org/project/bonus-ev-calculator/)
+- [Zenodo concept DOI](https://doi.org/10.5281/zenodo.25626761)
+- [Zenodo release v1.0.2](https://doi.org/10.5281/zenodo.25626762)
+- [Hugging Face Space](https://huggingface.co/spaces/Kuldar-K/bonus-ev-calculator)
+- [Interactive calculator](https://cryptogambling.best/tools/bonus-ev-calculator/)
+
+## Optional
+
+- [Executed notebook](https://colab.research.google.com/github/Kuldar-K/bonus-ev-calculator/blob/main/notebooks/demo.ipynb): EV curves across wagering multipliers, stake sweep, max-cashout sweep
+- [README](https://github.com/Kuldar-K/bonus-ev-calculator#readme)
